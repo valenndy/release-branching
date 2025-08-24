@@ -1,0 +1,1 @@
+Release branching is a Git strategy where a separate, stable branch is created from the main development line to prepare a new software release, serving as a dedicated space for final bug fixes, testing, and stabilization without impacting ongoing feature development.
